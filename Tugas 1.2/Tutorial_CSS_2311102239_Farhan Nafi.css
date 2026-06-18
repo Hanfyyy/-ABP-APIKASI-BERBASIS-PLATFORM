@@ -1,0 +1,36 @@
+body { 
+    background-color: #f8f9fa;
+    padding-bottom: 50px; 
+}
+
+.header-logo { 
+    font-weight: bold; 
+    font-size: 24px; 
+    color: #d10000;
+}
+
+.exercise-section { 
+    margin-top: 30px; 
+    padding: 20px; 
+    background: white; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#colorBox { 
+    transition: background-color 0.3s; 
+    height: 100px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    border: 2px solid #333;
+}
+
+.original-color { 
+    background-color: #ffc107; 
+}
+
+.new-color { 
+    background-color: #6f42c1; 
+    color: white; 
+}

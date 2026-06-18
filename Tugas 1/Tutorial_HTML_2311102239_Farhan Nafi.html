@@ -1,0 +1,31 @@
+<h2>Data Mahasiswa</h2>
+<form>
+    NIM : <input type="text" name="nim"><br><br>
+    Nama : <input type="text" name="nama"><br><br>
+
+    Tgl Lahir (dd-mm-yyyy): <input type="date" name="tgl_lahir"><br><br>
+
+    Jenis Kelamin : 
+    <input type="radio" name="gender" value="L"> Laki-Laki
+    <input type="radio" name="gender" value="P"> Perempuan<br><br>
+
+    Alamat di Bandung : <br>
+    <textarea name="alamat" rows="3" cols="30"></textarea><br><br>
+
+    Tinggal di : 
+    <select name="tinggal">
+        <option value="">--pilih--</option>
+        <option value="kos">Kos/kontrakan</option>
+        <option value="saudara">Rumah saudara</option>
+        <option value="ortu">Rumah orang tua</option>
+    </select><br><br>
+
+    Pilih 2 hobi yang paling disukai : <br>
+    <input type="checkbox" name="hobi[]" value="science"> Science
+    <input type="checkbox" name="hobi[]" value="technology"> Technology<br>
+    <input type="checkbox" name="hobi[]" value="art"> Art
+    <input type="checkbox" name="hobi[]" value="sport"> Sport<br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+</form>
